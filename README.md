@@ -12,7 +12,11 @@ I'm a debate coach too. At the BUTEXDC National Debate Fest 2022 I was joint Bes
 
 ## My latest articles
 
+- [Excel Formulas for Accountants: 8 to Learn First, With Audit Examples](https://ahnafbarizeenan.github.io/blog/excel-formulas-for-accountants.html)
+- [How to Become a Chartered Accountant (CA) in Bangladesh: ICAB Entry Rules, Fees and Exams](https://ahnafbarizeenan.github.io/blog/how-to-become-a-ca-in-bangladesh.html)
 - [AI in Accounting: Uses, Examples and Will It Replace Accountants?](https://medium.com/@ahnafbarizeenan/ai-in-accounting-uses-examples-and-will-it-replace-accountants-7bdf4589015c)
+
+More on [my blog](https://ahnafbarizeenan.github.io/blog/) and [Medium](https://medium.com/@ahnafbarizeenan).
 
 ## How to contact me
 
