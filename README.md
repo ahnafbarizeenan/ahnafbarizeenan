@@ -10,6 +10,10 @@ I'm a debate coach too. At the BUTEXDC National Debate Fest 2022 I was joint Bes
 - [Python Expense Tracker](https://github.com/ahnafbarizeenan/python-expense-tracker) records daily expenses in a CSV file and adds them up from the command line.
 - [My portfolio website](https://ahnafbarizeenan.github.io) has my background, projects and debate record.
 
+## My latest articles
+
+- [AI in Accounting: Uses, Examples and Will It Replace Accountants?](https://medium.com/@ahnafbarizeenan/ai-in-accounting-uses-examples-and-will-it-replace-accountants-7bdf4589015c)
+
 ## How to contact me
 
 Email me at [ahnafbarizeenan@gmail.com](mailto:ahnafbarizeenan@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/ahnaf-bari-zeenan/). I'm also on [About.me](https://about.me/Ahnafbarizeenan) and [Instagram](https://www.instagram.com/ahnafbarizeenan).
