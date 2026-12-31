@@ -1,21 +1,15 @@
-# Ahnaf Bari Zeenan: Chartered Accountancy (CA) student and Python learner in Dhaka, Bangladesh
+# Ahnaf Bari Zeenan, CA student in Dhaka, Bangladesh
 
-I'm a CA student at the Institute of Chartered Accountants of Bangladesh (ICAB) and an article student at Ali Chowdhury & Co. I'm training in audit, assurance and taxation, and I build small Python tools for audit and finance.
+I'm Ahnaf Bari Zeenan, a Chartered Accountancy (CA) student at the Institute of Chartered Accountants of Bangladesh (ICAB). I started my articleship at Ali Chowdhury & Co in July 2026, where I'm training in audit, assurance and taxation. I'm also learning Python, and I use it to write small tools for audit and accounting work.
 
-## What does Ahnaf Bari Zeenan do?
+I'm a debate coach too. At the BUTEXDC National Debate Fest 2022 I was joint Best Speaker at college level.
 
-- **Audit and tax:** CA articleship at Ali Chowdhury & Co in Dhaka since July 2026
-- **Python and data analytics:** practical tools that support audit and accounting work
-- **Public speaking and debate:** debate coach, and joint Best Speaker at college level at the BUTEXDC National Debate Fest 2022
+## My Python projects for audit and finance
 
-## Which projects has he built?
+- [Duplicate Invoice Checker](https://github.com/ahnafbarizeenan/duplicate-invoice-checker) finds invoices that may have been recorded or paid twice.
+- [Python Expense Tracker](https://github.com/ahnafbarizeenan/python-expense-tracker) records daily expenses in a CSV file and adds them up from the command line.
+- [My portfolio website](https://ahnafbarizeenan.github.io) has my background, projects and debate record.
 
-- **[Duplicate Invoice Checker](https://github.com/ahnafbarizeenan/duplicate-invoice-checker):** a Python audit tool that finds invoices that may have been recorded or paid twice
-- **[Python Expense Tracker](https://github.com/ahnafbarizeenan/python-expense-tracker):** a command-line tool that records and totals daily expenses in a CSV file
-- **[Portfolio website](https://ahnafbarizeenan.github.io):** background, projects and debate record
+## How to contact me
 
-## How can you contact him?
-
-Email [ahnafbarizeenan@gmail.com](mailto:ahnafbarizeenan@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/ahnaf-bari-zeenan/).
-
-More: [About.me](https://about.me/Ahnafbarizeenan) · [Instagram](https://www.instagram.com/ahnafbarizeenan)
+Email me at [ahnafbarizeenan@gmail.com](mailto:ahnafbarizeenan@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/ahnaf-bari-zeenan/). I'm also on [About.me](https://about.me/Ahnafbarizeenan) and [Instagram](https://www.instagram.com/ahnafbarizeenan).
