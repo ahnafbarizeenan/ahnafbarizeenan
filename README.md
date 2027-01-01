@@ -4,10 +4,11 @@ I'm Ahnaf Bari Zeenan, a Chartered Accountancy (CA) student at the Institute of 
 
 I'm a debate coach too. At the BUTEXDC National Debate Fest 2022 I was joint Best Speaker at college level.
 
-## My Python projects for audit and finance
+## My projects for audit, finance and writing
 
 - [Duplicate Invoice Checker](https://github.com/ahnafbarizeenan/duplicate-invoice-checker) finds invoices that may have been recorded or paid twice.
 - [Python Expense Tracker](https://github.com/ahnafbarizeenan/python-expense-tracker) records daily expenses in a CSV file and adds them up from the command line.
+- [Humanizer](https://humanizer.ahnafbarizeenan.workers.dev) is a free AI humanizer. Paste in AI-written text and it cuts the padding and stock phrases, with no sign-up.
 - [My portfolio website](https://ahnafbarizeenan.github.io) has my background, projects and debate record.
 
 ## My latest articles
