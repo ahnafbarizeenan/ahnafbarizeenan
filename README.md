@@ -13,6 +13,8 @@ I'm a debate coach too. At the BUTEXDC National Debate Fest 2022 I was joint Bes
 
 ## My latest articles
 
+- [CA vs ACCA in Bangladesh: Differences, Cost, Time and Which to Choose](https://ahnafbarizeenan.github.io/blog/ca-vs-acca-in-bangladesh.html)
+- [Python for Accounting and Finance: What It Does and How to Start](https://ahnafbarizeenan.github.io/blog/python-for-accounting-and-finance.html)
 - [Excel Formulas for Accountants: 8 to Learn First, With Audit Examples](https://ahnafbarizeenan.github.io/blog/excel-formulas-for-accountants.html)
 - [How to Become a Chartered Accountant (CA) in Bangladesh: ICAB Entry Rules, Fees and Exams](https://ahnafbarizeenan.github.io/blog/how-to-become-a-ca-in-bangladesh.html)
 - [AI in Accounting: Uses, Examples and Will It Replace Accountants?](https://medium.com/@ahnafbarizeenan/ai-in-accounting-uses-examples-and-will-it-replace-accountants-7bdf4589015c)
